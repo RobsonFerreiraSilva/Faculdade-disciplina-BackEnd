@@ -11,7 +11,7 @@ app.get('/sobre', (req, res) => {
 });
 
 app.get('/contato', (req, res) => {
-  res.send('Email: 2024100262@aluno.unicarioca.edu.br');
+  res.send('Email: aluno@aluno.unicarioca.edu.br');
 });
 
 app.get('/bemvindo', (req, res) => {
